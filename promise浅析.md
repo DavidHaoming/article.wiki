@@ -5,8 +5,8 @@
 
 
 
-<img src="img/js.png" width = "600" div/>
-<img src="img/java.png" width = "600" div/>
+<img src="https://github.com/DavidHaoming/article/blob/master/img/js.png" width = "600" div/>
+<img src="https://github.com/DavidHaoming/article/blob/master/img/java.png" width = "600" div/>
 
 从上图来看，其实本质上是一样的，js引擎为其提供了多线程的机制。但不同的是，请求后的操作，js必须放回主线程去运行，所以这时就需要回调函数和事件监听来实现这个目的，而promise正式为了简化这个过程而被约定出来
 
