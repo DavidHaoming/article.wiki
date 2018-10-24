@@ -77,3 +77,6 @@ new NewXHR(function(resolv, reject) {
 * return可以打断promise的状态，返回新的promise对象或者其他
 * return promise对象和return其他时候的区别需要注意
 * return主要是为了链式调用
+关于promise的具体api简易查阅官方文档
+
+[promise api文档](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Promise/then)
